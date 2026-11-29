@@ -15,11 +15,16 @@ public class PopupBuilder {
             // so this is an easier workaround
             JButton getSong = new JButton("Get Currently Playing Song");
             JLabel currentSong = new JLabel("Currently Playing: None");
+            JLabel statusLabel = new JLabel("waiting...");
             JPanel panel = new JPanel();
+            pauseButton.addActionListener(e -> {
+                //todo
+            });
             panel.add(pauseButton);
             panel.add(playButton);
             panel.add(getSong);
             panel.add(currentSong);
+            panel.add(statusLabel);
             JFrame frame = new JFrame("Spotify Music Manager");
             frame.add(panel);
             frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
