@@ -10,9 +10,9 @@ The original vision for this project was to create a program that can tracks whe
 
 ## How It Works
 
-A Java program that creates a Window that allows you to control certain Spotify features, such as Play and Pause. This program uses the Spotify Web API to connect to the user's Spotify account.
+A Java program that creates a Window that allows you to control certain Spotify features, such as Play and Pause. This program uses the Spotify Web API to connect to the user's Spotify account. First, the program requests authorization from the server, which is shown to the user as a webpage. Once the user logs in and allows access to their account, they are taken to a webpage containing a code. This code must be given back to the program, which is then sent to the server to request an access token. Finally, the access token is stored, and whenever the Spotify feature buttons are pressed, the program uses the access token to communicate with the Spotify website. 
 
-![System diagram](system-diagram.png)
+![Sequence diagram](cs193_sequence_diagram.drawio.png)
 
 ## Tech Stack
 
@@ -26,16 +26,19 @@ Download the repository to your files. Navigate to the file, go to the "out" fol
 
 ## Usage
 
-Tutorial link: https://youtu.be/eZeTPsG9CGs
 A Spotify Premium account is required to use this program, but Spotify offers a free trial of Premium that can be easily obtained.
-First, a message will be printed to the terminal saying "URI: ..." with a link. Open the link in your browser, and Spotify will ask you to allow access to your account. Click yes. You will then be taken to a website with "code=....." in the address. Copy this code into the "input code" box (don't forget to delete the existing text" and click "Submit code". Open Spotify on your browser, and you can now use the Pause, Play, and Get Current Song buttons. 
-If the program is not recognizing a Spotify instance, you may have to reload the website. 
+
+When the program is first run, a tab should pop up on the screen titled "Spotify Music Manager". Additionally, a message will be printed to the terminal saying "URI: ..." with a link. Open the link in your browser, and Spotify will ask you to allow access to your account. Click yes. You will then be taken to a website with "code=....." in the address. Copy this code into the "input code" box (don't forget to delete the existing text" and click "Submit code". Open Spotify on your browser, and you can now use the Pause, Play, and Get Current Song buttons. For example, if you start playing a song on Spotify, then click the Pause button on the program, the song will stop playing. 
+
+If the program is not responding to any buttons, you may have to reload the website and start playing a song. The program will not recognize an instance of Spotify if the website is merely open, so you must start playing a song first.
+
+Demo: 
 
 ## Roadmap
 
-- Settings Menu where you can change the default volume of music
-- Ability to pick whether you want to pause or lower the volume of your music
-- Skip button
+- [ ] Settings Menu where you can change the default volume of music
+- [ ] Ability to pick whether you want to pause or lower the volume of your music
+- [ ] Skip button
 
 ## Author
 
