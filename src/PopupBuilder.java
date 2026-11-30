@@ -4,7 +4,6 @@ import java.awt.event.ActionListener;
 public class PopupBuilder {
     public static void main(String[] args) {
         SwingUtilities.invokeLater(() -> {
-            boolean authorized = false;
             //AuthorizationSetter a = new AuthorizationSetter();
             AuthorizationSetter.authorizationCodeUri_Sync();
             JButton pauseButton = new JButton("Pause");
@@ -36,7 +35,13 @@ public class PopupBuilder {
                 }
             });
             getSongButton.addActionListener(e -> {
-                //todo
+                String songName = "";
+                try {
+                    songName = AuthorizationSetter.getCurrentSong();
+                    currentSong.setText(songName);
+                } catch (Exception ex) {
+                    statusLabel.setText("Error");
+                }
             });
             submitInput.addActionListener(e -> {
                 AuthorizationSetter.code = inputField.getText();

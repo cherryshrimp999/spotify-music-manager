@@ -1,5 +1,7 @@
 import se.michaelthelin.spotify.SpotifyApi;
 import se.michaelthelin.spotify.SpotifyHttpManager;
+import se.michaelthelin.spotify.enums.CountryCode;
+import se.michaelthelin.spotify.model_objects.miscellaneous.CurrentlyPlaying;
 import se.michaelthelin.spotify.requests.authorization.authorization_code.AuthorizationCodeRequest;
 import se.michaelthelin.spotify.requests.authorization.authorization_code.AuthorizationCodeUriRequest;
 import java.io.IOException;
@@ -7,6 +9,7 @@ import java.net.URI;
 import se.michaelthelin.spotify.exceptions.SpotifyWebApiException;
 import se.michaelthelin.spotify.model_objects.credentials.AuthorizationCodeCredentials;
 import org.apache.hc.core5.http.ParseException;
+import se.michaelthelin.spotify.requests.data.player.GetCurrentlyPlayingTrackRequest;
 import se.michaelthelin.spotify.requests.data.player.PausePlaybackRequest;
 import se.michaelthelin.spotify.requests.data.player.StartResumePlaybackRequest;
 
@@ -68,6 +71,18 @@ public class AuthorizationSetter {
             final String string = startUsersPlaybackRequest.execute();
         } catch (IOException | SpotifyWebApiException | ParseException e) {
             System.out.println("Error: " + e.getMessage());
+            throw new Exception();
+        }
+    }
+    public static String getCurrentSong() throws Exception {
+        GetCurrentlyPlayingTrackRequest getCurrentlyPlayingTrackRequest = spotifyApi
+            .getCurrentlyPlayingTrack()
+            .market(CountryCode.US)
+            .build();
+        try {
+            final CurrentlyPlaying currentlyPlaying = getCurrentlyPlayingTrackRequest.execute();
+            return (currentlyPlaying.getItem().getName());
+        } catch (IOException | SpotifyWebApiException | ParseException e) {
             throw new Exception();
         }
     }
