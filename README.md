@@ -17,7 +17,7 @@ A Java program that creates a Window that allows you to control certain Spotify 
 ## Tech Stack
 
 - **Language:** Java
-- **Libraries:** Gson
+- **Libraries:** Spotify Web API Java (https://github.com/spotify-web-api-java/spotify-web-api-java)
 - **External tools:** Spotify Web API
 
 ## Setup
