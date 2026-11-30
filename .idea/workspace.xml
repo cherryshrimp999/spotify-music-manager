@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b3ad5543-a8f5-4ac8-810c-476379643042" name="Changes" comment="Program now successfully gets the current song and displays it" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="switch-to-maven" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;cherryshrimp999&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/cherryshrimp999/spotify-music-manager.git&quot;,
+    &quot;accountId&quot;: &quot;328d2088-ae61-46d7-805c-5ad7c448accd&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000002568004" />
+      <entry key="MS500" value="1.0195826245705468" />
+      <entry key="S2" value="2.398463184998623" />
+      <entry key="S5" value="5.7630774445556225" />
+      <entry key="S10" value="9.376553811459267" />
+      <entry key="S30" value="14.810080083574103" />
+      <entry key="S60" value="18.387869730786278" />
+      <entry key="M2" value="23.48329054240239" />
+      <entry key="M5" value="33.87573049994372" />
+      <entry key="M10" value="46.622335070109166" />
+      <entry key="M15" value="57.63758899148524" />
+      <entry key="M30" value="82.34425867717577" />
+      <entry key="H1" value="109.3721253471285" />
+      <entry key="H2" value="143.48027747955692" />
+      <entry key="H4" value="195.01918023346974" />
+      <entry key="D1" value="370.1825137931381" />
+      <entry key="W1" value="459.5822539491741" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.433331310325381E-89" />
+      <entry key="S2" value="1.0891020753703254E-22" />
+      <entry key="S5" value="2.2607486136080256E-9" />
+      <entry key="S10" value="6.598052938671657E-5" />
+      <entry key="S30" value="0.06386520618368764" />
+      <entry key="S60" value="0.35719751031449853" />
+      <entry key="M2" value="0.8451049710904404" />
+      <entry key="M5" value="1.423850709620353" />
+      <entry key="M10" value="1.8454177052776795" />
+      <entry key="M15" value="2.317276398948378" />
+      <entry key="M30" value="3.7723075028341997" />
+      <entry key="H1" value="5.61451706578602" />
+      <entry key="H2" value="7.628940627836742" />
+      <entry key="H4" value="10.057300907152273" />
+      <entry key="D1" value="16.43198005325541" />
+      <entry key="W1" value="19.37059752750622" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9726549476535686" />
+      <entry key="MS500" value="1.013830581320557" />
+      <entry key="S2" value="2.3938245976401338" />
+      <entry key="S5" value="5.758371539032235" />
+      <entry key="S10" value="9.372676851716983" />
+      <entry key="S30" value="14.856933594946447" />
+      <entry key="S60" value="18.692376340688035" />
+      <entry key="M2" value="24.248888328912237" />
+      <entry key="M5" value="35.22851271059914" />
+      <entry key="M10" value="48.41395680434865" />
+      <entry key="M15" value="59.90886371330383" />
+      <entry key="M30" value="86.08159989995131" />
+      <entry key="H1" value="114.96253783781529" />
+      <entry key="H2" value="151.0937398872452" />
+      <entry key="H4" value="205.06658274380334" />
+      <entry key="D1" value="386.61170739815594" />
+      <entry key="W1" value="478.952369949966" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3MiRpkwknZSgkaZ13nr8aE8O6Zv" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AuthorizationCodeExample.executor": "Run",
+    "Application.AuthorizationCodeUriExample.executor": "Run",
+    "Application.PopupBuilder.executor": "Run",
+    "Application.Test.executor": "Run",
+    "Downloaded.Files.Path.Enabled": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "git.auto.fetch.suggestion.counter": "3",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Shuya\IdeaProjects\spotify-music-manager\src" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b3ad5543-a8f5-4ac8-810c-476379643042" name="Changes" comment="" />
+      <created>1795831586906</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795831586906</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Successfully sends a request to Spotify API for the access token" />
+    <MESSAGE value="Successfully parses the API response into the access token and token type" />
+    <MESSAGE value="Added popup using Swing with pause, play, and display song title buttons (no function yet)" />
+    <MESSAGE value="Added functionality to pause and play buttons" />
+    <MESSAGE value="Switched project to use Maven in order to use Spotify API library instead of coding from scratch" />
+    <MESSAGE value="Program now successfully gets the current song and displays it" />
+    <option name="LAST_COMMIT_MESSAGE" value="Program now successfully gets the current song and displays it" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
