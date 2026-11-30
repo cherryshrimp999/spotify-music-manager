@@ -22,11 +22,13 @@ A Java program that creates a Window that allows you to control certain Spotify 
 
 ## Setup
 
-(TBA)
+Download the repository to your files. Navigate to the file, go to the "out" folder, then "artifacts", then "spotify_music_manager_jar", and open the folder in your terminal. Run the file "spotify-music-manager.jar".
 
 ## Usage
 
 A Spotify Premium account is required to use this program, but Spotify offers a free trial of Premium that can be easily obtained.
+First, a message will be printed to the terminal saying "URI: ..." with a link. Open the link in your browser, and Spotify will ask you to allow access to your account. Click yes. You will then be taken to a website with "code=....." in the address. Copy this code into the "input code" box (don't forget to delete the existing text" and click "Submit code". Open Spotify on your browser, and you can now use the Pause, Play, and Get Current Song buttons. 
+If the program is not recognizing a Spotify instance, you may have to reload the website. 
 
 ## Roadmap
 
