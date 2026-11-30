@@ -9,11 +9,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b3ad5543-a8f5-4ac8-810c-476379643042" name="Changes" comment="Compiled project into a jar file">
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/gson_2_13_1.xml" afterDir="false" />
+    <list default="true" id="b3ad5543-a8f5-4ac8-810c-476379643042" name="Changes" comment="Reconfigured jar file to use the correct Main class">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/META-INF/MANIFEST.MF" beforeDir="false" afterPath="$PROJECT_DIR$/META-INF/MANIFEST.MF" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Test.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/artifacts/spotify_music_manager_jar/spotify-music-manager.jar" beforeDir="false" afterPath="$PROJECT_DIR$/out/artifacts/spotify_music_manager_jar/spotify-music-manager.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/AuthorizationSetter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/AuthorizationSetter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/PopupBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/PopupBuilder.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,7 +31,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="switch-to-maven" />
+        <entry key="$PROJECT_DIR$" value="main" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -50,61 +50,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0085189418586533" />
-      <entry key="MS500" value="1.640801743675684" />
-      <entry key="S2" value="3.7834760460133077" />
-      <entry key="S5" value="5.561882797606154" />
-      <entry key="S10" value="6.583286463767047" />
-      <entry key="S30" value="7.473162059287159" />
-      <entry key="S60" value="7.728959748339308" />
-      <entry key="M2" value="7.887944270610668" />
-      <entry key="M5" value="10.342069552200726" />
-      <entry key="M10" value="20.95526870287788" />
-      <entry key="M15" value="33.08856410849674" />
-      <entry key="M30" value="63.67001001195341" />
-      <entry key="H1" value="99.86113751442143" />
-      <entry key="H2" value="141.69685083772123" />
-      <entry key="H4" value="198.42023862507787" />
-      <entry key="D1" value="381.4835942610125" />
-      <entry key="W1" value="473.92582346552916" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000000033" />
+      <entry key="S10" value="1.000000081031197" />
+      <entry key="S30" value="1.0068742695147836" />
+      <entry key="S60" value="1.1206070412904519" />
+      <entry key="M2" value="1.5666804990963528" />
+      <entry key="M5" value="2.8271457291162503" />
+      <entry key="M10" value="6.6839000184936035" />
+      <entry key="M15" value="14.001112046302026" />
+      <entry key="M30" value="42.787062130055574" />
+      <entry key="H1" value="89.85232094373262" />
+      <entry key="H2" value="146.82910695688471" />
+      <entry key="H4" value="215.94823160115826" />
+      <entry key="D1" value="418.6575112948148" />
+      <entry key="W1" value="518.3748779424416" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.3611600652869127E-207" />
-      <entry key="S5" value="2.4716588006899972E-83" />
-      <entry key="S10" value="6.898964630190736E-42" />
-      <entry key="S30" value="3.00875639356979E-14" />
-      <entry key="S60" value="2.4517138302981456E-7" />
-      <entry key="M2" value="7.001503870271543E-4" />
-      <entry key="M5" value="0.08332526946161024" />
-      <entry key="M10" value="0.446427375636507" />
-      <entry key="M15" value="0.8996672857669036" />
-      <entry key="M30" value="2.3504939220326393" />
-      <entry key="H1" value="4.431884450547218" />
-      <entry key="H2" value="6.778010640739945" />
-      <entry key="H4" value="9.479827827066003" />
-      <entry key="D1" value="16.270830966901098" />
-      <entry key="W1" value="19.343344449382354" />
+      <entry key="S2" value="9.288129360081789E-85" />
+      <entry key="S5" value="2.4387725727530894E-34" />
+      <entry key="S10" value="1.5616569958710804E-17" />
+      <entry key="S30" value="2.4995503169168098E-6" />
+      <entry key="S60" value="0.001580996621680965" />
+      <entry key="M2" value="0.03976226681142135" />
+      <entry key="M5" value="0.278537814290373" />
+      <entry key="M10" value="0.601291420562438" />
+      <entry key="M15" value="0.9140179360051023" />
+      <entry key="M30" value="2.0399279948116025" />
+      <entry key="H1" value="4.184153075406903" />
+      <entry key="H2" value="6.9930930954847" />
+      <entry key="H4" value="10.210736884806872" />
+      <entry key="D1" value="17.906211271397723" />
+      <entry key="W1" value="21.281526669779673" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9739976705836036" />
-      <entry key="MS500" value="1.627693476881545" />
-      <entry key="S2" value="3.7751262156929486" />
-      <entry key="S5" value="5.556276828085985" />
-      <entry key="S10" value="6.579741282380594" />
-      <entry key="S30" value="7.471752807036654" />
-      <entry key="S60" value="7.728221810782499" />
-      <entry key="M2" value="7.888200090377895" />
-      <entry key="M5" value="10.421066439631877" />
-      <entry key="M10" value="21.388572120930217" />
-      <entry key="M15" value="33.97028475818277" />
-      <entry key="M30" value="65.99866263133465" />
-      <entry key="H1" value="104.27396390503546" />
-      <entry key="H2" value="148.461093152011" />
-      <entry key="H4" value="207.8907278255172" />
-      <entry key="D1" value="397.751664631599" />
-      <entry key="W1" value="493.26868685383766" />
+      <entry key="MS100" value="2.0838926335051014E-10" />
+      <entry key="MS500" value="0.011581773514084648" />
+      <entry key="S2" value="0.3280528136479902" />
+      <entry key="S5" value="0.6402911613093677" />
+      <entry key="S10" value="0.8001820319069827" />
+      <entry key="S30" value="0.9351424261438832" />
+      <entry key="S60" value="1.0845430837761485" />
+      <entry key="M2" value="1.5842863601958619" />
+      <entry key="M5" value="3.091763017400648" />
+      <entry key="M10" value="7.274327642269498" />
+      <entry key="M15" value="14.904100712571882" />
+      <entry key="M30" value="44.81286694555205" />
+      <entry key="H1" value="94.02106518778228" />
+      <entry key="H2" value="153.80926650187456" />
+      <entry key="H4" value="226.14953434048775" />
+      <entry key="D1" value="436.5608056899514" />
+      <entry key="W1" value="539.6558940999209" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -118,39 +118,40 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.AuthorizationCodeExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AuthorizationCodeUriExample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PopupBuilder.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Spotify Music Manager.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Test.executor&quot;: &quot;Run&quot;,
-    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
-    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
-    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;3&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Artifacts&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AuthorizationCodeExample.executor": "Run",
+    "Application.AuthorizationCodeUriExample.executor": "Run",
+    "Application.PopupBuilder.executor": "Run",
+    "Application.Spotify Music Manager.executor": "Run",
+    "Application.Test.executor": "Run",
+    "Downloaded.Files.Path.Enabled": "true",
+    "JAR Application.Spotify Music Manager JAR.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "add-skip-button",
+    "git.auto.fetch.suggestion.counter": "3",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Artifacts",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Shuya\IdeaProjects\spotify-music-manager\src" />
@@ -220,7 +221,8 @@
     <MESSAGE value="Program now successfully gets the current song and displays it" />
     <MESSAGE value="Adding unversioned files" />
     <MESSAGE value="Compiled project into a jar file" />
-    <option name="LAST_COMMIT_MESSAGE" value="Compiled project into a jar file" />
+    <MESSAGE value="Reconfigured jar file to use the correct Main class" />
+    <option name="LAST_COMMIT_MESSAGE" value="Reconfigured jar file to use the correct Main class" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

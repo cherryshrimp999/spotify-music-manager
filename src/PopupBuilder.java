@@ -8,6 +8,7 @@ public class PopupBuilder {
             AuthorizationSetter.authorizationCodeUri_Sync();
             JButton pauseButton = new JButton("Pause");
             JButton playButton = new JButton("Play");
+            JButton skipButton = new JButton("Skip");
             //Unsure how to add function that updates when the song changes;
             //Spotify API has a function to get currently playing track,
             // so this is an easier workaround
@@ -43,12 +44,21 @@ public class PopupBuilder {
                     statusLabel.setText("Error");
                 }
             });
+            skipButton.addActionListener(e -> {
+                try {
+                    AuthorizationSetter.skipSong();
+                    statusLabel.setText("Skipped");
+                } catch (Exception ex) {
+                    statusLabel.setText("Error");
+                }
+            });
             submitInput.addActionListener(e -> {
                 AuthorizationSetter.code = inputField.getText();
                 AuthorizationSetter.authorizationCode_Sync();
             });
             panel.add(pauseButton);
             panel.add(playButton);
+            panel.add(skipButton);
             panel.add(getSongButton);
             panel.add(currentSong);
             panel.add(statusLabel);
