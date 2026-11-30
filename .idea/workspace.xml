@@ -1,10 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="spotify-music-manager:jar" />
+    </artifacts-to-build>
+  </component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b3ad5543-a8f5-4ac8-810c-476379643042" name="Changes" comment="Program now successfully gets the current song and displays it" />
+    <list default="true" id="b3ad5543-a8f5-4ac8-810c-476379643042" name="Changes" comment="Compiled project into a jar file">
+      <change afterPath="$PROJECT_DIR$/.idea/artifacts/spotify_music_manager_jar.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/gson_2_13_1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/META-INF/MANIFEST.MF" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/artifacts/spotify_music_manager_jar/spotify-music-manager.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spotify-music-manager.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/PopupBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/PopupBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/Test.class" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -40,61 +55,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000002568004" />
-      <entry key="MS500" value="1.0195826245705468" />
-      <entry key="S2" value="2.398463184998623" />
-      <entry key="S5" value="5.7630774445556225" />
-      <entry key="S10" value="9.376553811459267" />
-      <entry key="S30" value="14.810080083574103" />
-      <entry key="S60" value="18.387869730786278" />
-      <entry key="M2" value="23.48329054240239" />
-      <entry key="M5" value="33.87573049994372" />
-      <entry key="M10" value="46.622335070109166" />
-      <entry key="M15" value="57.63758899148524" />
-      <entry key="M30" value="82.34425867717577" />
-      <entry key="H1" value="109.3721253471285" />
-      <entry key="H2" value="143.48027747955692" />
-      <entry key="H4" value="195.01918023346974" />
-      <entry key="D1" value="370.1825137931381" />
-      <entry key="W1" value="459.5822539491741" />
+      <entry key="MS100" value="1.0085189418586533" />
+      <entry key="MS500" value="1.640801743675684" />
+      <entry key="S2" value="3.7834760460133077" />
+      <entry key="S5" value="5.561882797606154" />
+      <entry key="S10" value="6.583286463767047" />
+      <entry key="S30" value="7.473162059287159" />
+      <entry key="S60" value="7.728959748339308" />
+      <entry key="M2" value="7.887944270610668" />
+      <entry key="M5" value="10.342069552200726" />
+      <entry key="M10" value="20.95526870287788" />
+      <entry key="M15" value="33.08856410849674" />
+      <entry key="M30" value="63.67001001195341" />
+      <entry key="H1" value="99.86113751442143" />
+      <entry key="H2" value="141.69685083772123" />
+      <entry key="H4" value="198.42023862507787" />
+      <entry key="D1" value="381.4835942610125" />
+      <entry key="W1" value="473.92582346552916" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="8.433331310325381E-89" />
-      <entry key="S2" value="1.0891020753703254E-22" />
-      <entry key="S5" value="2.2607486136080256E-9" />
-      <entry key="S10" value="6.598052938671657E-5" />
-      <entry key="S30" value="0.06386520618368764" />
-      <entry key="S60" value="0.35719751031449853" />
-      <entry key="M2" value="0.8451049710904404" />
-      <entry key="M5" value="1.423850709620353" />
-      <entry key="M10" value="1.8454177052776795" />
-      <entry key="M15" value="2.317276398948378" />
-      <entry key="M30" value="3.7723075028341997" />
-      <entry key="H1" value="5.61451706578602" />
-      <entry key="H2" value="7.628940627836742" />
-      <entry key="H4" value="10.057300907152273" />
-      <entry key="D1" value="16.43198005325541" />
-      <entry key="W1" value="19.37059752750622" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.3611600652869127E-207" />
+      <entry key="S5" value="2.4716588006899972E-83" />
+      <entry key="S10" value="6.898964630190736E-42" />
+      <entry key="S30" value="3.00875639356979E-14" />
+      <entry key="S60" value="2.4517138302981456E-7" />
+      <entry key="M2" value="7.001503870271543E-4" />
+      <entry key="M5" value="0.08332526946161024" />
+      <entry key="M10" value="0.446427375636507" />
+      <entry key="M15" value="0.8996672857669036" />
+      <entry key="M30" value="2.3504939220326393" />
+      <entry key="H1" value="4.431884450547218" />
+      <entry key="H2" value="6.778010640739945" />
+      <entry key="H4" value="9.479827827066003" />
+      <entry key="D1" value="16.270830966901098" />
+      <entry key="W1" value="19.343344449382354" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9726549476535686" />
-      <entry key="MS500" value="1.013830581320557" />
-      <entry key="S2" value="2.3938245976401338" />
-      <entry key="S5" value="5.758371539032235" />
-      <entry key="S10" value="9.372676851716983" />
-      <entry key="S30" value="14.856933594946447" />
-      <entry key="S60" value="18.692376340688035" />
-      <entry key="M2" value="24.248888328912237" />
-      <entry key="M5" value="35.22851271059914" />
-      <entry key="M10" value="48.41395680434865" />
-      <entry key="M15" value="59.90886371330383" />
-      <entry key="M30" value="86.08159989995131" />
-      <entry key="H1" value="114.96253783781529" />
-      <entry key="H2" value="151.0937398872452" />
-      <entry key="H4" value="205.06658274380334" />
-      <entry key="D1" value="386.61170739815594" />
-      <entry key="W1" value="478.952369949966" />
+      <entry key="MS100" value="0.9739976705836036" />
+      <entry key="MS500" value="1.627693476881545" />
+      <entry key="S2" value="3.7751262156929486" />
+      <entry key="S5" value="5.556276828085985" />
+      <entry key="S10" value="6.579741282380594" />
+      <entry key="S30" value="7.471752807036654" />
+      <entry key="S60" value="7.728221810782499" />
+      <entry key="M2" value="7.888200090377895" />
+      <entry key="M5" value="10.421066439631877" />
+      <entry key="M10" value="21.388572120930217" />
+      <entry key="M15" value="33.97028475818277" />
+      <entry key="M30" value="65.99866263133465" />
+      <entry key="H1" value="104.27396390503546" />
+      <entry key="H2" value="148.461093152011" />
+      <entry key="H4" value="207.8907278255172" />
+      <entry key="D1" value="397.751664631599" />
+      <entry key="W1" value="493.26868685383766" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -113,6 +128,7 @@
     "Application.AuthorizationCodeExample.executor": "Run",
     "Application.AuthorizationCodeUriExample.executor": "Run",
     "Application.PopupBuilder.executor": "Run",
+    "Application.Spotify Music Manager.executor": "Run",
     "Application.Test.executor": "Run",
     "Downloaded.Files.Path.Enabled": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -122,6 +138,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
     "git.auto.fetch.suggestion.counter": "3",
@@ -133,7 +150,7 @@
     "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Libraries",
+    "project.structure.last.edited": "Artifacts",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
     "settings.editor.selected.configurable": "preferences.pluginManager"
@@ -143,6 +160,29 @@
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Shuya\IdeaProjects\spotify-music-manager\src" />
     </key>
+  </component>
+  <component name="RunManager" selected="Application.Spotify Music Manager">
+    <configuration name="Spotify Music Manager" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="PopupBuilder" />
+      <module name="spotify-music-manager" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Spotify Music Manager JAR" type="JarApplication">
+      <option name="JAR_PATH" value="$PROJECT_DIR$/out/artifacts/spotify_music_manager_jar/spotify-music-manager.jar" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\Shuya\IdeaProjects\spotify-music-manager" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <method v="2">
+        <option name="BuildArtifacts" enabled="true">
+          <artifact name="spotify-music-manager:jar" />
+        </option>
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.Spotify Music Manager" />
+      <item itemvalue="JAR Application.Spotify Music Manager JAR" />
+    </list>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -183,7 +223,9 @@
     <MESSAGE value="Added functionality to pause and play buttons" />
     <MESSAGE value="Switched project to use Maven in order to use Spotify API library instead of coding from scratch" />
     <MESSAGE value="Program now successfully gets the current song and displays it" />
-    <option name="LAST_COMMIT_MESSAGE" value="Program now successfully gets the current song and displays it" />
+    <MESSAGE value="Adding unversioned files" />
+    <MESSAGE value="Compiled project into a jar file" />
+    <option name="LAST_COMMIT_MESSAGE" value="Compiled project into a jar file" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
