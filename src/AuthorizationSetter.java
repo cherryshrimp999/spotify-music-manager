@@ -11,6 +11,7 @@ import se.michaelthelin.spotify.model_objects.credentials.AuthorizationCodeCrede
 import org.apache.hc.core5.http.ParseException;
 import se.michaelthelin.spotify.requests.data.player.GetCurrentlyPlayingTrackRequest;
 import se.michaelthelin.spotify.requests.data.player.PausePlaybackRequest;
+import se.michaelthelin.spotify.requests.data.player.SkipToNextRequest;
 import se.michaelthelin.spotify.requests.data.player.StartResumePlaybackRequest;
 
 // gives the user authorization as demanded by Spotify's Web API
@@ -83,6 +84,17 @@ public class AuthorizationSetter {
             final CurrentlyPlaying currentlyPlaying = getCurrentlyPlayingTrackRequest.execute();
             return (currentlyPlaying.getItem().getName());
         } catch (IOException | SpotifyWebApiException | ParseException e) {
+            throw new Exception();
+        }
+    }
+    public static void skipSong() throws Exception {
+        SkipToNextRequest skipToNextRequest = spotifyApi
+            .skipToNext()
+            .build();
+        try {
+            final String string = skipToNextRequest.execute();
+        } catch (IOException | SpotifyWebApiException | ParseException e) {
+            System.out.println("Error: " + e.getMessage());
             throw new Exception();
         }
     }
