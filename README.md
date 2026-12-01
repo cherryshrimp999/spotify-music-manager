@@ -26,19 +26,21 @@ Download the repository to your files. Navigate to the file, go to the "out" fol
 
 ## Usage
 
-A Spotify Premium account is required to use this program, but Spotify offers a free trial of Premium that can be easily obtained.
+A Spotify Premium account is required to use this program, but Spotify offers a free trial of Premium that can be easily obtained. Additionally, you are required to provide me with the email connected to the Spotify account so that I can allow you access to my Spotify app.
 
 When the program is first run, a tab should pop up on the screen titled "Spotify Music Manager". Additionally, a message will be printed to the terminal saying "URI: ..." with a link. Open the link in your browser, and Spotify will ask you to allow access to your account. Click yes. You will then be taken to a website with "code=....." in the address. Copy this code into the "input code" box (don't forget to delete the existing text" and click "Submit code". Open Spotify on your browser, and you can now use the Pause, Play, and Get Current Song buttons. For example, if you start playing a song on Spotify, then click the Pause button on the program, the song will stop playing. 
 
 If the program is not responding to any buttons, you may have to reload the website and start playing a song. The program will not recognize an instance of Spotify if the website is merely open, so you must start playing a song first.
 
-Demo: 
+If the code from the "code=" is invalid, try running the program again and generating a new code. 
+
+Demo: https://youtu.be/UI9fPpqpttY
 
 ## Roadmap
 
 - [ ] Settings Menu where you can change the default volume of music
 - [ ] Ability to pick whether you want to pause or lower the volume of your music
-- [ ] Skip button
+- [x] Skip button
 
 ## Author
 
